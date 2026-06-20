@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Profile - Shaadi.com</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="form-card">
+        <header class="form-header">
+            <div class="form-logo">Shaadi.com</div>
+            <div class="form-subtitle">Find your perfect match. Begin your journey today.</div>
+        </header>
+
+        <form action="#" method="POST" onsubmit="alert('Congratulations! Your matchmaking profile has been created successfully.'); return false;">
+            
+            <!-- Section 1: Basic Account Details -->
+            <div class="form-section-title">Account Details</div>
+            
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" class="form-control" placeholder="E.g., Rajesh Kumar" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" class="form-control" placeholder="E.g., rajesh@example.com" required>
+                </div>
+            </div>
+
+            <!-- Section 2: Personal Profile Details -->
+            <div class="form-section-title">Personal Profile Details</div>
+            
+            <div class="form-grid">
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" id="dob" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="religion">Religion</label>
+                    <input type="text" id="religion" class="form-control" placeholder="E.g., Hindu, Sikh, Christian" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>Gender</label>
+                    <div class="options-group">
+                        <label class="option-label">
+                            <input type="radio" name="gender" value="male" required> Male
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="gender" value="female"> Female
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="gender" value="other"> Other
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>Marital Status</label>
+                    <div class="options-group">
+                        <label class="option-label">
+                            <input type="radio" name="marital_status" value="never_married" required> Never Married
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="marital_status" value="divorced"> Divorced
+                        </label>
+                        <label class="option-label">
+                            <input type="radio" name="marital_status" value="widowed"> Widowed
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 3: Lifestyle & Interests -->
+            <div class="form-section-title">Hobbies & Lifestyle</div>
+            
+            <div class="form-group">
+                <label>Select Hobbies / Interests (Select all that apply)</label>
+                <div class="options-group">
+                    <label class="option-label">
+                        <input type="checkbox" name="hobbies" value="travel"> Travelling
+                    </label>
+                    <label class="option-label">
+                        <input type="checkbox" name="hobbies" value="cooking"> Cooking
+                    </label>
+                    <label class="option-label">
+                        <input type="checkbox" name="hobbies" value="reading"> Reading Books
+                    </label>
+                    <label class="option-label">
+                        <input type="checkbox" name="hobbies" value="music"> Listening to Music
+                    </label>
+                    <label class="option-label">
+                        <input type="checkbox" name="hobbies" value="fitness"> Fitness & Yoga
+                    </label>
+                </div>
+            </div>
+
+            <!-- Section 4: Profile Photos & Documents -->
+            <div class="form-section-title">Upload Profile Photo</div>
+            
+            <div class="form-group">
+                <label for="profile_photo">Choose a clear photo for your profile (JPEG/PNG)</label>
+                <div class="file-upload-wrapper">
+                    <input type="file" id="profile_photo" class="file-upload-input" accept="image/*" required>
+                </div>
+            </div>
+
+            <button type="submit" class="btn-submit">Register Profile</button>
+        </form>
+    </div>
+
+</body>
+</html>

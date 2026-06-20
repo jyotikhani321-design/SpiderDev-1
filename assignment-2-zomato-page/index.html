@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bites & Bytes Bistro - Gourmet Delivery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container hero-content">
+            <h1>Bites & Bytes Bistro</h1>
+            <div class="hero-meta">
+                <span>Gourmet Burgers, Italian & Desserts</span>
+                <span>•</span>
+                <span>30-40 mins delivery</span>
+                <span>•</span>
+                <span class="rating-badge">4.8 ★</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="main-layout">
+            
+            <!-- Left Side: Menu -->
+            <div class="menu-section">
+                <!-- Menu Card -->
+                <section class="card">
+                    <h2 class="section-title">Chef's Special Menu</h2>
+                    <div class="menu-table-wrapper">
+                        <table class="menu-table">
+                            <thead>
+                                <tr>
+                                    <th>Dish</th>
+                                    <th>Type</th>
+                                    <th>Price</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="menu-item-info">
+                                        <h3>The Ultimate Stack Burger</h3>
+                                        <p>Double gourmet beef/veggie patty, melted cheddar, caramelised onions, truffle mayo.</p>
+                                    </td>
+                                    <td><span class="badge badge-nonveg">Non-Veg</span></td>
+                                    <td class="price">₹349</td>
+                                </tr>
+                                <tr>
+                                    <td class="menu-item-info">
+                                        <h3>Truffle Mushroom Risotto</h3>
+                                        <p>Creamy Arborio rice slow-cooked with fresh wild mushrooms, parmesan cheese, and truffle oil.</p>
+                                    </td>
+                                    <td><span class="badge badge-veg">Veg</span></td>
+                                    <td class="price">₹429</td>
+                                </tr>
+                                <tr>
+                                    <td class="menu-item-info">
+                                        <h3>Peri Peri Crusted Fries</h3>
+                                        <p>Golden potato fries tossed in home-ground spice mix, served with garlic aioli.</p>
+                                    </td>
+                                    <td><span class="badge badge-veg">Veg</span></td>
+                                    <td class="price">₹189</td>
+                                </tr>
+                                <tr>
+                                    <td class="menu-item-info">
+                                        <h3>Sizzling Chocolate Brownie</h3>
+                                        <p>Warm fudge brownie with walnuts, topped with vanilla ice cream and dark chocolate drizzle.</p>
+                                    </td>
+                                    <td><span class="badge badge-veg">Veg</span></td>
+                                    <td class="price">₹249</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Side: Sticky Checkout / Order Form -->
+            <div class="order-section">
+                <section class="card order-card">
+                    <h2 class="section-title">Place Your Order</h2>
+                    <form action="#" method="POST" onsubmit="alert('Order placed successfully! Dev team is on it.'); return false;">
+                        
+                        <div class="form-group">
+                            <label for="select-dish">Select Item</label>
+                            <select id="select-dish" class="form-control" required>
+                                <option value="" disabled selected>Choose a delicacy</option>
+                                <option value="burger">The Ultimate Stack Burger - ₹349</option>
+                                <option value="risotto">Truffle Mushroom Risotto - ₹429</option>
+                                <option value="fries">Peri Peri Crusted Fries - ₹189</option>
+                                <option value="brownie">Sizzling Chocolate Brownie - ₹249</option>
+                            </select>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="quantity">Quantity</label>
+                            <select id="quantity" class="form-control" required>
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                                <option value="5">5</option>
+                            </select>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="address">Delivery Address</label>
+                            <textarea id="address" class="form-control" placeholder="Enter your full address here..." required></textarea>
+                        </div>
+ 
+                        <div class="form-group">
+                            <label for="notes">Special Instructions</label>
+                            <input type="text" id="notes" class="form-control" placeholder="E.g., Make it extra spicy, Ring doorbell">
+                        </div>
+ 
+                        <button type="submit" class="btn-order">Order Now</button>
+                    </form>
+                </section>
+            </div>
+
+        </div>
+
+        <!-- Customer Reviews section at the very bottom -->
+        <section class="card reviews-section">
+            <h2 class="section-title">Customer Reviews</h2>
+            <ul class="reviews-list">
+                <li class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">AS</div>
+                            <span class="reviewer-name">Amit Sharma</span>
+                        </div>
+                        <span class="review-rating">★★★★★</span>
+                    </div>
+                    <p class="review-comment">"The Ultimate Stack Burger is out of this world! Incredible flavor and super juicy. Highly recommend."</p>
+                </li>
+                <li class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">PK</div>
+                            <span class="reviewer-name">Pooja Kapoor</span>
+                        </div>
+                        <span class="review-rating">★★★★☆</span>
+                    </div>
+                    <p class="review-comment">"The Truffle Risotto was delicious and creamy. Deducting one star because delivery took 10 minutes longer than expected."</p>
+                </li>
+                <li class="review-item">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">RN</div>
+                            <span class="reviewer-name">Rohan Nair</span>
+                        </div>
+                        <span class="review-rating">★★★★★</span>
+                    </div>
+                    <p class="review-comment">"Best brownie in town. Soft, rich, and gooey. Ordering this every weekend now!"</p>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+</body>
+</html>
